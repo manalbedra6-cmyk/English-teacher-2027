@@ -1,0 +1,18 @@
+{
+  "status": "مبنية على نشاطات كتيّب My World in Words - تُراجع مع الأستاذة",
+  "language": "الإنجليزية",
+  "level": "السنة الرابعة ابتدائي",
+  "errors": [
+    { "code": "E1", "concept": "الحرف الذي لا يُنطق", "wrong": "نطق gh في daughter", "right": "daughter (دوتر)", "hint": "في هذه الكلمة حرفان نكتبهما ولا ننطقهما. أين هما؟", "pages": [7, 18] },
+    { "code": "E2", "concept": "صوت th", "wrong": "نطق three مثل tree", "right": "three (ثري)", "hint": "ضع طرف لسانك بين أسنانك. ماذا تسمع؟", "pages": [9, 14] },
+    { "code": "E3", "concept": "الكلمة الصغيرة am / is / are", "wrong": "I playing football.", "right": "I am playing football.", "hint": "تنقص كلمة صغيرة بعد I. ما هي؟", "pages": [23, 30, 32, 37, 38] },
+    { "code": "E4", "concept": "الكلمة التي تطابق صاحبها have / has", "wrong": "Sherine have a dog.", "right": "Sherine has a dog.", "hint": "انظر إلى Sherine. هل الكلمة بعدها تطابقها؟", "pages": [14, 39, 43] },
+    { "code": "E5", "concept": "كلمة الإشارة This / These / That / Those", "wrong": "This are hens.", "right": "These are hens.", "hint": "هل ترى دجاجة واحدة أم أكثر؟", "pages": [39, 44, 46, 49] },
+    { "code": "E6", "concept": "ترتيب كلمات الجملة", "wrong": "My is name Lina.", "right": "My name is Lina.", "hint": "بأي كلمة تبدأ الجملة؟ ابحث عن الحرف الكبير.", "pages": [6, 25, 26, 34, 37, 39, 43, 44, 49, 50] },
+    { "code": "E7", "concept": "السؤال وجوابه المناسب", "wrong": "How old are you? I am from Algeria.", "right": "How old are you? I am ten years old.", "hint": "السؤال عن العمر أم عن البلد؟", "pages": [8, 13, 23, 30, 42, 47] },
+    { "code": "E8", "concept": "كلمات المكان behind / in front of / on the right of / on the left of", "wrong": "The canteen is behind library.", "right": "The canteen is behind the library.", "hint": "أين يوجد الشيء؟ أمام أم خلف أم بجانب؟", "pages": [17, 25, 26, 27, 38, 45] },
+    { "code": "E9", "concept": "كتابة حروف الكلمة كاملة ومرتبة", "wrong": "hopital", "right": "hospital", "hint": "اقرأ الكلمة بالمقاطع. أي حرف ينقص؟", "pages": [7, 8, 10, 11, 14, 15, 21, 22, 24, 27, 28, 29, 46, 49] },
+    { "code": "E10", "concept": "الحرف الكبير والنقطة", "wrong": "i am from algeria", "right": "I am from Algeria.", "hint": "انظر إلى أول الجملة وآخرها. ماذا ينقص؟", "pages": [10, 12, 13, 26] }
+  ],
+  "fallback": { "code": "E0", "concept": "خطأ جديد", "message": "خطأ جديد، سنعود إليه" }
+}

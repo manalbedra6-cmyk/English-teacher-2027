@@ -1,0 +1,1187 @@
+{
+ "book": "My World in Words",
+ "note": "رقم الصفحة هو رقمها في ملف PDF، فالكتيّب لا يحمل أرقامًا مطبوعة. الصفحة 33 تكرار للصفحة 22.",
+ "units": {
+  "family": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   21
+  ],
+  "school": [
+   17,
+   18,
+   19,
+   24,
+   25,
+   26,
+   27
+  ],
+  "games-food": [
+   22,
+   23,
+   28,
+   29,
+   30,
+   31,
+   32,
+   34,
+   35,
+   36,
+   37,
+   38,
+   41,
+   42,
+   43
+  ],
+  "animals": [
+   20,
+   39,
+   40,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50
+  ]
+ },
+ "pages": {
+  "6": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and complete the table",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Read the text and tick the right box",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Reorder the words to get a correct sentence",
+     "concepts": [
+      "E6"
+     ]
+    }
+   ],
+   "handwriting": "I love my family."
+  },
+  "7": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and circle the right answer",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Read the text and find the jobs",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Circle the pairs",
+     "concepts": []
+    },
+    {
+     "n": 4,
+     "title": "Reorder the letters to get correct words",
+     "concepts": [
+      "E9",
+      "E1"
+     ]
+    }
+   ]
+  },
+  "8": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and complete the table",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Find in the text the missing letters",
+     "concepts": [
+      "E9"
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Colour the right question",
+     "concepts": [
+      "E7"
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Match the pairs",
+     "concepts": []
+    }
+   ]
+  },
+  "9": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and complete the table",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Write the numbers",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Complete the family tree of Firas",
+     "concepts": []
+    },
+    {
+     "n": 4,
+     "title": "Match the words according to the sound",
+     "concepts": [
+      "E2"
+     ]
+    }
+   ]
+  },
+  "10": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Fill in the gaps with words from the text",
+     "concepts": [
+      "E3"
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Read the text and tick the right box",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Join the parts to get correct words",
+     "concepts": [
+      "E9"
+     ]
+    }
+   ],
+   "handwriting": "I am from Algeria."
+  },
+  "11": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and complete the table",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Write in letters",
+     "concepts": [
+      "E9"
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Match the pairs",
+     "concepts": [
+      "E9"
+     ]
+    }
+   ],
+   "handwriting": "Samir is my nephew."
+  },
+  "12": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and fill in the gaps with the right job",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Match the pairs",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Choose the right letters from the box to get the name of the job",
+     "concepts": [
+      "E9"
+     ]
+    }
+   ],
+   "handwriting": "My grandfather is a farmer."
+  },
+  "13": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and tick True or False",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Match the pairs",
+     "concepts": [
+      "E9"
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Colour the right question",
+     "concepts": [
+      "E7"
+     ]
+    }
+   ],
+   "handwriting": "Algeria is my country."
+  },
+  "14": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and fill in the gaps",
+     "concepts": [
+      "E4",
+      "E3"
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Read the text and match the pairs",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Reorder the letters and write correct words",
+     "concepts": [
+      "E9"
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Circle the pairs",
+     "concepts": [
+      "E2"
+     ]
+    }
+   ]
+  },
+  "15": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and complete the table",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Read the text and circle the right answer",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Reorder the letters and write the correct word",
+     "concepts": [
+      "E9"
+     ]
+    }
+   ],
+   "handwriting": "Salima is my aunt."
+  },
+  "16": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and complete the table",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Read the text and tick the right box",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Identify and circle the right object",
+     "concepts": []
+    }
+   ],
+   "handwriting": "My father is a teacher."
+  },
+  "17": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and circle the correct answer",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Read the text and list down the school objects",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Match the pairs",
+     "concepts": [
+      "E8"
+     ]
+    }
+   ],
+   "handwriting": "I have a nice schoolbag."
+  },
+  "18": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and write True or False",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Fill in the gaps from the text",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Match the words that have the same rhyme",
+     "concepts": [
+      "E1"
+     ]
+    }
+   ],
+   "handwriting": "The canteen is behind the library."
+  },
+  "19": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and color the right answer",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Match the pairs",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Circle the right answer",
+     "concepts": []
+    }
+   ],
+   "handwriting": "I play in the courtyard."
+  },
+  "20": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and color the right answer",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Match the pairs",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Circle the right answer",
+     "concepts": []
+    }
+   ],
+   "handwriting": "My grandpa raises animals on his farm."
+  },
+  "21": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and tick the right box",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Find in the text the missing letters",
+     "concepts": [
+      "E9"
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Choose the right words to write the right sentence",
+     "concepts": [
+      "E6"
+     ]
+    }
+   ],
+   "handwriting": "Rami speaks Arabic, Tamazight and English."
+  },
+  "22": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and circle the right answer",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Read the text and find the missing letters",
+     "concepts": [
+      "E9"
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Colour group games",
+     "concepts": []
+    },
+    {
+     "n": 4,
+     "title": "Circle the words that have the same sound as \"good\"",
+     "concepts": []
+    }
+   ],
+   "handwriting": "I am at the gym."
+  },
+  "23": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and write True or False",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Match the pairs",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Complete with the right words",
+     "concepts": [
+      "E3"
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Colour the right answer",
+     "concepts": [
+      "E7"
+     ]
+    }
+   ],
+   "handwriting": "I enjoy flying kites."
+  },
+  "24": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and write True or False",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Read the text and find the missing letters",
+     "concepts": [
+      "E9"
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Colour the school objects",
+     "concepts": []
+    }
+   ],
+   "handwriting": "Mrs Zahra is my teacher of Arabic."
+  },
+  "25": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and tick the right box",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Find in the text the missing words",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Reorder the words to get a correct sentence",
+     "concepts": [
+      "E6",
+      "E8"
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Colour the words that contain the same sound as \"book\"",
+     "concepts": []
+    }
+   ],
+   "handwriting": "I love my school."
+  },
+  "26": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and complete the table",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Join the parts to get correct words",
+     "concepts": [
+      "E9"
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Reorder the words to get a correct question and answer",
+     "concepts": [
+      "E6",
+      "E8"
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Classify the words in the right boxes",
+     "concepts": []
+    }
+   ],
+   "handwriting": "Where is the library?"
+  },
+  "27": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and write True or False",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Read the text and list down the school objects on the desk",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Circle the school subjects",
+     "concepts": []
+    },
+    {
+     "n": 4,
+     "title": "Fill in the gaps with: on the right of, in front of, behind",
+     "concepts": [
+      "E8"
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Reorder the letters and write the correct word",
+     "concepts": [
+      "E9"
+     ]
+    }
+   ]
+  },
+  "28": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and complete the table",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Read the text and write True or False",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Read the text and find the missing letters",
+     "concepts": [
+      "E9"
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Tick the words that have the same sound as \"room\"",
+     "concepts": []
+    }
+   ],
+   "handwriting": "My friends are playing hide-and-seek."
+  },
+  "29": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and circle the right answer",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Fill in the gaps with: on, in",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Reorder the letters to get correct words",
+     "concepts": [
+      "E9"
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Match the words that have the same rhyme",
+     "concepts": []
+    }
+   ],
+   "handwriting": "Rami is a footballer."
+  },
+  "30": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and say True or False",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Put the words in the right boxes: indoor, outdoor",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Read the question and colour the right answer",
+     "concepts": [
+      "E7"
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Circle the right answer",
+     "concepts": [
+      "E3"
+     ]
+    }
+   ],
+   "handwriting": "I am doing workouts."
+  },
+  "31": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and find the missing words",
+     "concepts": [
+      "E4"
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Match A, B and C",
+     "concepts": [
+      "E9"
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Classify the words: indoor, outdoor",
+     "concepts": []
+    }
+   ],
+   "handwriting": "I am flying a kite."
+  },
+  "32": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and write True or False",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Colour individual games with red and team games with blue",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Complete with the right words",
+     "concepts": [
+      "E3"
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Circle the words that have the same sound as \"football\"",
+     "concepts": []
+    }
+   ],
+   "handwriting": "I like playing chess."
+  },
+  "34": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and complete",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Match the pairs",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Reorder the following sentence",
+     "concepts": [
+      "E6"
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Match the words that have the same rhyme",
+     "concepts": []
+    }
+   ],
+   "handwriting": "Fruits are healthy."
+  },
+  "35": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and complete the table",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Match the pairs",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Read the text and find the hidden word in the box",
+     "concepts": [
+      "E9"
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Tick the words that have the same sound as \"chips\"",
+     "concepts": []
+    }
+   ],
+   "handwriting": "My mother prepares delicious dishes."
+  },
+  "36": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and find the missing words",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Read the text and say True or False",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Classify the words: healthy, unhealthy food",
+     "concepts": []
+    },
+    {
+     "n": 4,
+     "title": "Tick the words that have the same sound as \"fish\"",
+     "concepts": []
+    }
+   ],
+   "handwriting": "I eat healthy food."
+  },
+  "37": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and choose the right answer",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Put the verbs in the right place: having, flying, jumping",
+     "concepts": [
+      "E3"
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Reorder the words to get a correct sentence",
+     "concepts": [
+      "E6"
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Tick the words that have the same sound as \"good\"",
+     "concepts": []
+    }
+   ],
+   "handwriting": "Lina is swinging."
+  },
+  "38": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and circle the right answer",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Match the pairs",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Complete the dialogue",
+     "concepts": [
+      "E3",
+      "E7"
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Tick the right box",
+     "concepts": [
+      "E8"
+     ]
+    }
+   ],
+   "handwriting": "We like swimming."
+  },
+  "39": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and write True or False",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Read the text and complete the table",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Put in: This, These",
+     "concepts": [
+      "E5"
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Reorder this sentence",
+     "concepts": [
+      "E6",
+      "E4"
+     ]
+    }
+   ],
+   "handwriting": "This cow is eating grass."
+  },
+  "40": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and find the right words",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Read the text and write True or False",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Match the pairs",
+     "concepts": []
+    }
+   ],
+   "handwriting": "This is a barn."
+  },
+  "41": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and find the right words",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Read the text and write True or False",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Match the pairs",
+     "concepts": []
+    }
+   ],
+   "handwriting": "This is my favourite dish."
+  },
+  "42": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and find the missing words",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Read the text and circle the right answer",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Colour the right answer",
+     "concepts": [
+      "E7"
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Tick the words that have the same sound as \"sick\"",
+     "concepts": []
+    }
+   ],
+   "handwriting": "I feel very well."
+  },
+  "43": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and write True or False",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Read the text and complete the table",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Reorder the following sentence",
+     "concepts": [
+      "E6",
+      "E4"
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Tick the words that have the same sound as \"sneeze\"",
+     "concepts": []
+    }
+   ],
+   "handwriting": "This is a wheelchair."
+  },
+  "44": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and complete the table",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Read the text and write True or False",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Put a tick in the right box",
+     "concepts": []
+    },
+    {
+     "n": 4,
+     "title": "Reorder the following sentence",
+     "concepts": [
+      "E6",
+      "E5"
+     ]
+    }
+   ],
+   "handwriting": "Lina prefers gazelles."
+  },
+  "45": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and write True or False",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Read the text and find the missing words",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Classify the animals in the right boxes",
+     "concepts": []
+    },
+    {
+     "n": 4,
+     "title": "Put the right answer: on the right, on the left",
+     "concepts": [
+      "E8"
+     ]
+    }
+   ],
+   "handwriting": "Cows are herbivores."
+  },
+  "46": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and circle the right answer",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Read the text and find the missing letters",
+     "concepts": [
+      "E9"
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Put: This, That, These, Those",
+     "concepts": [
+      "E5"
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Circle the words with the same sound as \"bird\"",
+     "concepts": []
+    }
+   ],
+   "handwriting": "The kids are at the zoo."
+  },
+  "47": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and circle the right answer",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Read the text and find the right words",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Match the pairs",
+     "concepts": [
+      "E7"
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Circle the words with the same sound as \"short\"",
+     "concepts": []
+    }
+   ],
+   "handwriting": "These are chicks around the hen."
+  },
+  "48": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and complete the table",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Read the text and write True or False",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Read the text and find the missing words",
+     "concepts": []
+    },
+    {
+     "n": 4,
+     "title": "Tick the words that have the same sound as \"horse\"",
+     "concepts": []
+    }
+   ],
+   "handwriting": "I prefer tigers."
+  },
+  "49": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and find the missing words",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Unscramble the following words",
+     "concepts": [
+      "E9"
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Reorder the following sentence",
+     "concepts": [
+      "E6",
+      "E5"
+     ]
+    }
+   ],
+   "handwriting": "Rabbits are cute animals."
+  },
+  "50": {
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Read the text and tick True or False",
+     "concepts": []
+    },
+    {
+     "n": 2,
+     "title": "Match the pairs",
+     "concepts": []
+    },
+    {
+     "n": 3,
+     "title": "Reorder the following sentence",
+     "concepts": [
+      "E6"
+     ]
+    }
+   ],
+   "handwriting": "The wolf is on the right of the tree."
+  }
+ }
+}
