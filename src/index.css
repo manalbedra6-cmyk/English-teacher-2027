@@ -1,0 +1,189 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Baloo Bhaijaan 2", system-ui, -apple-system, sans-serif;
+  --font-display: "Baloo Bhaijaan 2", system-ui, sans-serif;
+  --font-hand: "Playwrite GB S", "Segoe Print", "Comic Sans MS", cursive;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #f7f7f2;
+  --color-surface: #eceee9;
+  --color-surface-strong: #e3e6df;
+  --color-teal-brand: #2d736b;
+  --color-teal-dark: #235c56;
+  --color-teal-soft: #e2efed;
+  --color-amber-brand: #f3a712;
+  --color-amber-dark: #d9910a;
+  --color-amber-soft: #fdf2da;
+  --color-ink: #1b1f1e;
+  --color-muted: #555c5a;
+  --color-footer: #1f2120;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #f7f7f2;
+    color: #1b1f1e;
+  }
+
+  body {
+    background-color: #f7f7f2;
+    color: #1b1f1e;
+    margin: 0;
+  }
+
+  .font-en {
+    font-family: var(--font-display), var(--font-sans);
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #2d736b;
+    outline-offset: 2px;
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-toast-in {
+  animation: toast-in 0.25s ease-out both;
+}
+
+/* كلمات الشريط البرتقالي تتحرك ببطء، وتتوقف لمن يفضّل تقليل الحركة. */
+@keyframes ribbon-flow {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.ribbon-flow {
+  animation: ribbon-flow 26s linear infinite;
+}
+
+/* أيقونات الكلمات: قفزة عند الضغط، وقفزات متتابعة عند المرور على البطاقة. */
+@keyframes icon-pop {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.35) rotate(-10deg); }
+  70% { transform: scale(0.94) rotate(6deg); }
+  100% { transform: scale(1); }
+}
+
+.icon-pop {
+  animation: icon-pop 0.5s ease-out;
+}
+
+@keyframes icon-hop {
+  40% { transform: translateY(-16%) rotate(-6deg); }
+}
+
+button:hover .icon-hop,
+button:focus-visible .icon-hop,
+button:active .icon-hop {
+  animation: icon-hop 0.45s ease-out;
+}
+
+/* نجوم الجواب الصحيح. */
+.burst {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.burst i {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  font-size: 2rem;
+  font-style: normal;
+  opacity: 0;
+  animation: burst 0.9s ease-out;
+}
+@keyframes burst {
+  0% { opacity: 1; transform: translate(-50%, -50%) rotate(var(--a)) translateY(0) scale(0.4); }
+  100% { opacity: 0; transform: translate(-50%, -50%) rotate(var(--a)) translateY(-190px) scale(1.2); }
+}
+
+@keyframes shake {
+  25% { transform: translateX(-8px); }
+  50% { transform: translateX(7px); }
+  75% { transform: translateX(-4px); }
+}
+.shake {
+  animation: shake 0.35s ease-out;
+}
+
+/* عينا البومة: تتبعان الفأرة والكتابة، وترمشان، وتنامان إن طال السكون. */
+.pupil {
+  transition: transform 0.09s linear;
+}
+.lid {
+  transform-box: fill-box;
+  transform-origin: 50% 0;
+  transform: scaleY(0);
+  animation: blink 5.5s infinite;
+}
+@keyframes blink {
+  0%, 95%, 100% { transform: scaleY(0); }
+  97.5% { transform: scaleY(1); }
+}
+.asleep .lid {
+  animation: none;
+  transform: scaleY(1);
+  transition: transform 0.6s ease-in;
+}
+.zzz {
+  opacity: 0;
+}
+.asleep .zzz {
+  opacity: 1;
+  transition: opacity 0.6s 0.5s;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .print-certificate,
+  .print-certificate * {
+    visibility: visible;
+  }
+  .print-certificate {
+    position: fixed;
+    inset: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

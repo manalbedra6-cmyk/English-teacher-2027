@@ -4,6 +4,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { GoogleGenAI } from '@google/genai';
 import { buildSystemInstruction, hideTarget, parseAgentRequest, runAgent } from './agent.ts';
+import { deleteSet, EXERCISES_DIR, listSets, readSheet, saveSet } from './exercises.ts';
+import { parseStudentFile, runProgressAgent } from './progressAgent.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -466,7 +468,96 @@ interface IncomingMessage {
 }
 
 const app = express();
+app.set('trust proxy', 1);
+
+// الرابط العام يستعمل مفتاح صاحب المشروع، فنحدّ عدد الطلبات لكل زائر وفي اليوم كله.
+const hits = new Map<string, number[]>();
+let dayCount = { day: '', n: 0 };
+app.use('/api', (req, res, next) => {
+  if (!isProduction || req.method === 'GET') return next();
+  const now = Date.now();
+  const mine = (hits.get(req.ip ?? '') ?? []).filter((t) => now - t < 60_000);
+  const day = new Date().toISOString().slice(0, 10);
+  if (dayCount.day !== day) dayCount = { day, n: 0 };
+  if (mine.length >= 20 || dayCount.n >= 800) {
+    res.status(429).json({ error: 'طلبات كثيرة الآن. انتظر دقيقة ثم أعد المحاولة.' });
+    return;
+  }
+  mine.push(now);
+  dayCount.n += 1;
+  if (hits.size > 2000) hits.clear();
+  hits.set(req.ip ?? '', mine);
+  next();
+});
+
+// الحفظ يرسل صور الملف كلها دفعة واحدة، فله حد أكبر، وهو متاح على حاسوب صاحب المشروع فقط.
+if (!isProduction) app.use('/api/exercises/save', express.json({ limit: '60mb' }));
 app.use(express.json({ limit: '6mb' }));
+
+app.get('/api/exercises', (_req, res) => {
+  res.json({ sets: listSets(), canSave: !isProduction });
+});
+
+app.post('/api/exercises/read', async (req, res) => {
+  const { photo, text } = (req.body ?? {}) as { photo?: unknown; text?: unknown };
+  const sheet = {
+    photo: typeof photo === 'string' && /^[A-Za-z0-9+/=]{100,}$/.test(photo) ? photo : undefined,
+    text: typeof text === 'string' && text.trim() ? text.trim().slice(0, 12000) : undefined,
+  };
+  const apiKey = process.env.GEMINI_API_KEY;
+  if (!apiKey || (!sheet.photo && !sheet.text)) {
+    res.status(400).json({ error: apiKey ? 'الملف فارغ.' : 'مفتاح Gemini غير مضبوط.' });
+    return;
+  }
+  try {
+    let result: Awaited<ReturnType<typeof readSheet>> | null = null;
+    if (Date.now() >= heliumCooldownUntil) {
+      try {
+        result = await readSheet(getSharedAi(apiKey), 'gemini-helium', sheet);
+      } catch (err) {
+        if (!isRateLimitError(err)) throw err;
+        heliumCooldownUntil = Date.now() + 15 * 60 * 1000;
+      }
+    }
+    res.json(result ?? (await readSheet(getSharedAi(apiKey), 'gemini-3.5-flash-lite', sheet)));
+  } catch (err) {
+    console.error('Exercise import error:', err);
+    res.status(isRateLimitError(err) ? 429 : 502).json({
+      error: isRateLimitError(err)
+        ? 'انتهى الحد المجاني لـ Gemini الآن. انتظر قليلًا ثم أعد المحاولة.'
+        : 'تعذّرت قراءة هذه الصفحة. أعد المحاولة.',
+    });
+  }
+});
+
+app.post('/api/exercises/save', (req, res) => {
+  const set = isProduction ? null : saveSet(req.body);
+  if (!set) {
+    res.status(400).json({ error: 'تعذّر حفظ هذا الفصل.' });
+    return;
+  }
+  res.json({ set });
+});
+
+app.delete('/api/exercises/:id', (req, res) => {
+  res.status(!isProduction && deleteSet(req.params.id) ? 200 : 400).json({});
+});
+
+app.use('/exercises', express.static(EXERCISES_DIR));
+
+app.post('/api/progress-agent', async (req, res) => {
+  const apiKey = process.env.GEMINI_API_KEY;
+  if (!apiKey) {
+    res.status(503).json({ error: 'مفتاح Gemini غير مضبوط.' });
+    return;
+  }
+  try {
+    res.json(await runProgressAgent(getSharedAi(apiKey), 'gemini-3.5-flash-lite', parseStudentFile(req.body)));
+  } catch (err) {
+    console.error('Progress agent error:', err);
+    res.status(502).json({ error: 'تعذّر تحديث الخطة.' });
+  }
+});
 
 app.post('/api/tutor', async (req, res) => {
   try {
@@ -517,8 +608,8 @@ app.post('/api/tutor', async (req, res) => {
         ? {
             type: 'user_input' as const,
             content: [
-              ...(i === cleaned.length - 1 && agentReq.pageImage
-                ? [{ type: 'image' as const, data: agentReq.pageImage, mime_type: 'image/jpeg' as const }]
+              ...(i === cleaned.length - 1 && agentReq.photo
+                ? [{ type: 'image' as const, data: agentReq.photo, mime_type: 'image/jpeg' as const }]
                 : []),
               { type: 'text' as const, text: msg.text },
             ],
@@ -923,7 +1014,6 @@ ${
 async function startServer() {
   if (isProduction) {
     const distPath = path.resolve(__dirname, 'dist');
-    app.use('/assets', express.static(path.resolve(__dirname, 'public/assets')));
     app.use(express.static(distPath));
     app.get('*', (_req, res) => {
       res.sendFile(path.join(distPath, 'index.html'));
@@ -935,6 +1025,7 @@ async function startServer() {
       appType: 'spa',
     });
     app.use(vite.middlewares);
+    if (!process.env.NO_SYNC) void import('./sync.ts').then((m) => m.startSync());
   }
 
   app.listen(PORT, '0.0.0.0', () => {

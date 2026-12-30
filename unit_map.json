@@ -57,1128 +57,1639 @@
  },
  "pages": {
   "6": {
+   "competence": "يقدّم أفراد عائلته",
+   "vocabulary": [
+    "grandfather",
+    "grandmother",
+    "parents",
+    "aunt",
+    "brother",
+    "sister"
+   ],
+   "rule": "This is my + اسم من العائلة",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and complete the table",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and tick the right box",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Reorder the words to get a correct sentence",
-     "concepts": [
-      "E6"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "I love my family."
   },
   "7": {
+   "competence": "يتكلّم عن المهن وأماكن العمل",
+   "vocabulary": [
+    "baker",
+    "doctor",
+    "carpenter",
+    "nurse",
+    "hospital",
+    "clinic"
+   ],
+   "rule": "He is a … / She works in …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and circle the right answer",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and find the jobs",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Circle the pairs",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Reorder the letters to get correct words",
-     "concepts": [
-      "E9",
-      "E1"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     }
    ]
   },
   "8": {
+   "competence": "يسأل عن العمر والبلد ويجيب",
+   "vocabulary": [
+    "Algerian",
+    "British",
+    "Palestinian",
+    "Arabic",
+    "French",
+    "English"
+   ],
+   "rule": "How old are you? I am … years old.",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and complete the table",
-     "concepts": []
+     "concepts": [
+      "E8"
+     ],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Find in the text the missing letters",
-     "concepts": [
-      "E9"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Colour the right question",
      "concepts": [
-      "E7"
-     ]
+      "E8"
+     ],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Match the pairs",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     }
    ]
   },
   "9": {
+   "competence": "يعرّف بنفسه وبعائلته",
+   "vocabulary": [
+    "Palestinian",
+    "teacher",
+    "housewife",
+    "forty-five",
+    "thirty",
+    "eleven"
+   ],
+   "rule": "His name is … / Her name is …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and complete the table",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Write the numbers",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Complete the family tree of Firas",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Match the words according to the sound",
      "concepts": [
-      "E2"
-     ]
+      "E7"
+     ],
+     "mode": "شفهي"
     }
    ]
   },
   "10": {
+   "competence": "يقدّم نفسه وإخوته",
+   "vocabulary": [
+    "name",
+    "years old",
+    "from",
+    "brothers",
+    "fourteen",
+    "twenty"
+   ],
+   "rule": "My name is … / I am from …",
    "tasks": [
     {
      "n": 1,
      "title": "Fill in the gaps with words from the text",
-     "concepts": [
-      "E3"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and tick the right box",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Join the parts to get correct words",
-     "concepts": [
-      "E9"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "I am from Algeria."
   },
   "11": {
+   "competence": "يصف قريبًا ومهنته",
+   "vocabulary": [
+    "cook",
+    "restaurant",
+    "nephew",
+    "niece",
+    "uncle",
+    "cousin"
+   ],
+   "rule": "She is my brother's … / I work in …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and complete the table",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Write in letters",
-     "concepts": [
-      "E9"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Match the pairs",
-     "concepts": [
-      "E9"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "Samir is my nephew."
   },
   "12": {
+   "competence": "يربط المهنة بمكان العمل",
+   "vocabulary": [
+    "bakery",
+    "dentist",
+    "clinic",
+    "cook",
+    "restaurant",
+    "teacher"
+   ],
+   "rule": "He works in a …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and fill in the gaps with the right job",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Match the pairs",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Choose the right letters from the box to get the name of the job",
-     "concepts": [
-      "E9"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "My grandfather is a farmer."
   },
   "13": {
+   "competence": "يقدّم صديقًا وجنسيته",
+   "vocabulary": [
+    "friend",
+    "Algerian",
+    "bus driver",
+    "housewife",
+    "reading"
+   ],
+   "rule": "Where are you from? I am from …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and tick True or False",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Match the pairs",
-     "concepts": [
-      "E9"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Colour the right question",
-     "concepts": [
-      "E7"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "Algeria is my country."
   },
   "14": {
+   "competence": "يصف عائلة صديق",
+   "vocabulary": [
+    "architect",
+    "tailor",
+    "friend",
+    "dog",
+    "white"
+   ],
+   "rule": "She has a …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and fill in the gaps",
      "concepts": [
-      "E4",
-      "E3"
-     ]
+      "E4"
+     ],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and match the pairs",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Reorder the letters and write correct words",
-     "concepts": [
-      "E9"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Circle the pairs",
      "concepts": [
-      "E2"
-     ]
+      "E7"
+     ],
+     "mode": "كتابي"
     }
    ]
   },
   "15": {
+   "competence": "يقدّم العائلة بالأعمار والمهن",
+   "vocabulary": [
+    "policeman",
+    "son",
+    "daughter",
+    "nephew",
+    "niece",
+    "painting"
+   ],
+   "rule": "This is my … / He is …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and complete the table",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and circle the right answer",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Reorder the letters and write the correct word",
-     "concepts": [
-      "E9"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "Salima is my aunt."
   },
   "16": {
+   "competence": "يصف عمل الطبيب وأدواته",
+   "vocabulary": [
+    "doctor",
+    "clinic",
+    "stethoscope",
+    "schoolbag",
+    "saw"
+   ],
+   "rule": "She works in a …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and complete the table",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and tick the right box",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Identify and circle the right object",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "My father is a teacher."
   },
   "17": {
+   "competence": "يصف مكتبه وأدواته",
+   "vocabulary": [
+    "desk",
+    "computer",
+    "pens",
+    "pencils",
+    "copybooks",
+    "bookcase"
+   ],
+   "rule": "on the right of / behind / in front of",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and circle the correct answer",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and list down the school objects",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Match the pairs",
-     "concepts": [
-      "E8"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "I have a nice schoolbag."
   },
   "18": {
+   "competence": "يصف مدرسته",
+   "vocabulary": [
+    "classroom",
+    "lab",
+    "library",
+    "canteen",
+    "office"
+   ],
+   "rule": "There is … / There are …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and write True or False",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Fill in the gaps from the text",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Match the words that have the same rhyme",
      "concepts": [
-      "E1"
-     ]
+      "E1",
+      "E2"
+     ],
+     "mode": "شفهي"
     }
    ],
    "handwriting": "The canteen is behind the library."
   },
   "19": {
+   "competence": "يصف محفظته",
+   "vocabulary": [
+    "schoolbag",
+    "copybooks",
+    "pen",
+    "slate",
+    "green",
+    "red"
+   ],
+   "rule": "I have + عدد + جمع بـ s",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and color the right answer",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Match the pairs",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Circle the right answer",
-     "concepts": []
+     "concepts": [
+      "E9"
+     ],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "I play in the courtyard."
   },
   "20": {
+   "competence": "يتكلّم عن المزرعة",
+   "vocabulary": [
+    "farm",
+    "cows",
+    "sheep",
+    "potatoes",
+    "tomatoes",
+    "vegetables"
+   ],
+   "rule": "He works on … / He has …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and color the right answer",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Match the pairs",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Circle the right answer",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "My grandpa raises animals on his farm."
   },
   "21": {
+   "competence": "يقدّم الأحفاد ومهنهم",
+   "vocabulary": [
+    "grandmother",
+    "painter",
+    "doctor",
+    "nurse",
+    "twenty"
+   ],
+   "rule": "He is a … / an architect",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and tick the right box",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Find in the text the missing letters",
-     "concepts": [
-      "E9"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Choose the right words to write the right sentence",
      "concepts": [
-      "E6"
-     ]
+      "E3"
+     ],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "Rami speaks Arabic, Tamazight and English."
   },
   "22": {
+   "competence": "يعبّر عمّا يفعله الآن في العطلة",
+   "vocabulary": [
+    "trampoline",
+    "swinging",
+    "kite",
+    "happy",
+    "excited"
+   ],
+   "rule": "I am + فعل + ing",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and circle the right answer",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and find the missing letters",
-     "concepts": [
-      "E9"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Colour group games",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Circle the words that have the same sound as \"good\"",
-     "concepts": []
+     "concepts": [
+      "E2"
+     ],
+     "mode": "شفهي"
     }
    ],
    "handwriting": "I am at the gym."
   },
   "23": {
+   "competence": "يتكلّم عن ألعاب نهاية الأسبوع",
+   "vocabulary": [
+    "park",
+    "hide and seek",
+    "football",
+    "kites",
+    "weekend"
+   ],
+   "rule": "I am playing … / I love playing …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and write True or False",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Match the pairs",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Complete with the right words",
-     "concepts": [
-      "E3"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Colour the right answer",
-     "concepts": [
-      "E7"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "I enjoy flying kites."
   },
   "24": {
+   "competence": "يسأل عن المواد الدراسية",
+   "vocabulary": [
+    "mathematics",
+    "Arabic",
+    "history",
+    "science",
+    "subject"
+   ],
+   "rule": "Do you have …? Yes, we do. / No, we do not.",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and write True or False",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and find the missing letters",
-     "concepts": [
-      "E9"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Colour the school objects",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "Mrs Zahra is my teacher of Arabic."
   },
   "25": {
+   "competence": "يسأل عن أماكن المدرسة",
+   "vocabulary": [
+    "library",
+    "canteen",
+    "courtyard",
+    "flowers",
+    "cousin"
+   ],
+   "rule": "Is there a …? Yes, there is …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and tick the right box",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Find in the text the missing words",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Reorder the words to get a correct sentence",
-     "concepts": [
-      "E6",
-      "E8"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Colour the words that contain the same sound as \"book\"",
-     "concepts": []
+     "concepts": [
+      "E2"
+     ],
+     "mode": "شفهي"
     }
    ],
    "handwriting": "I love my school."
   },
   "26": {
+   "competence": "يحدّد الأماكن في المدرسة",
+   "vocabulary": [
+    "headmaster",
+    "office",
+    "desk",
+    "chair",
+    "papers",
+    "bookcase"
+   ],
+   "rule": "Where is the …? It is behind the …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and complete the table",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Join the parts to get correct words",
-     "concepts": [
-      "E9"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Reorder the words to get a correct question and answer",
-     "concepts": [
-      "E6",
-      "E8"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Classify the words in the right boxes",
-     "concepts": []
+     "concepts": [
+      "E2"
+     ],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "Where is the library?"
   },
   "27": {
+   "competence": "يصف القسم وموقع الأشياء",
+   "vocabulary": [
+    "tables",
+    "chairs",
+    "locker",
+    "whiteboard",
+    "schoolbag"
+   ],
+   "rule": "on the right of / in front of / behind",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and write True or False",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and list down the school objects on the desk",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Circle the school subjects",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Fill in the gaps with: on the right of, in front of, behind",
-     "concepts": [
-      "E8"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 5,
      "title": "Reorder the letters and write the correct word",
-     "concepts": [
-      "E9"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     }
    ]
   },
   "28": {
+   "competence": "يصف ألعاب الأطفال في الساحة",
+   "vocabulary": [
+    "swinging",
+    "jumping",
+    "sliding",
+    "seesaw",
+    "football"
+   ],
+   "rule": "He is + فعل + ing",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and complete the table",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and write True or False",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Read the text and find the missing letters",
-     "concepts": [
-      "E9"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Tick the words that have the same sound as \"room\"",
-     "concepts": []
+     "concepts": [
+      "E2"
+     ],
+     "mode": "شفهي"
     }
    ],
    "handwriting": "My friends are playing hide-and-seek."
   },
   "29": {
+   "competence": "يصف جدّته وما تحب",
+   "vocabulary": [
+    "nice",
+    "funny",
+    "sudoku",
+    "reading",
+    "stories"
+   ],
+   "rule": "She plays … / on the weekend, in winter",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and circle the right answer",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Fill in the gaps with: on, in",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Reorder the letters to get correct words",
-     "concepts": [
-      "E9"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Match the words that have the same rhyme",
-     "concepts": []
+     "concepts": [],
+     "mode": "شفهي"
     }
    ],
    "handwriting": "Rami is a footballer."
   },
   "30": {
+   "competence": "يصف نشاط كل فرد في البيت",
+   "vocabulary": [
+    "video games",
+    "chess",
+    "watching TV",
+    "bedroom",
+    "balcony"
+   ],
+   "rule": "What are you doing? I am …ing",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and say True or False",
-     "concepts": []
+     "concepts": [],
+     "mode": "شفهي"
     },
     {
      "n": 2,
      "title": "Put the words in the right boxes: indoor, outdoor",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Read the question and colour the right answer",
-     "concepts": [
-      "E7"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Circle the right answer",
-     "concepts": [
-      "E3"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "I am doing workouts."
   },
   "31": {
+   "competence": "يتكلّم عن فصله المفضّل",
+   "vocabulary": [
+    "summer",
+    "winter",
+    "spring",
+    "autumn",
+    "swimming",
+    "cousins"
+   ],
+   "rule": "I like … because …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and find the missing words",
-     "concepts": [
-      "E4"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Match A, B and C",
-     "concepts": [
-      "E9"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Classify the words: indoor, outdoor",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "I am flying a kite."
   },
   "32": {
+   "competence": "يتكلّم عن الألعاب الداخلية",
+   "vocabulary": [
+    "winter",
+    "cold",
+    "video games",
+    "sudoku",
+    "bedroom"
+   ],
+   "rule": "I am … / Rami is … / We are …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and write True or False",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Colour individual games with red and team games with blue",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Complete with the right words",
-     "concepts": [
-      "E3"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Circle the words that have the same sound as \"football\"",
-     "concepts": []
+     "concepts": [
+      "E2"
+     ],
+     "mode": "شفهي"
     }
    ],
    "handwriting": "I like playing chess."
   },
   "34": {
+   "competence": "يسمّي الطعام الصحي",
+   "vocabulary": [
+    "potatoes",
+    "tomatoes",
+    "lettuce",
+    "onions",
+    "fish",
+    "bananas"
+   ],
+   "rule": "These are … / Sweets give a toothache.",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and complete",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Match the pairs",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Reorder the following sentence",
-     "concepts": [
-      "E6"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Match the words that have the same rhyme",
-     "concepts": []
+     "concepts": [],
+     "mode": "شفهي"
     }
    ],
    "handwriting": "Fruits are healthy."
   },
   "35": {
+   "competence": "يصف وجبة في المطعم",
+   "vocabulary": [
+    "couscous",
+    "chicken",
+    "spaghetti",
+    "cheese",
+    "lunch"
+   ],
+   "rule": "I am eating … with …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and complete the table",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Match the pairs",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Read the text and find the hidden word in the box",
-     "concepts": [
-      "E9"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Tick the words that have the same sound as \"chips\"",
-     "concepts": []
+     "concepts": [],
+     "mode": "شفهي"
     }
    ],
    "handwriting": "My mother prepares delicious dishes."
   },
   "36": {
+   "competence": "يميّز الطعام الصحي وغير الصحي",
+   "vocabulary": [
+    "fruits",
+    "vegetables",
+    "chips",
+    "sweets",
+    "soda",
+    "milk"
+   ],
+   "rule": "I eat … / I do not eat …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and find the missing words",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and say True or False",
-     "concepts": []
+     "concepts": [],
+     "mode": "شفهي"
     },
     {
      "n": 3,
      "title": "Classify the words: healthy, unhealthy food",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Tick the words that have the same sound as \"fish\"",
-     "concepts": []
+     "concepts": [],
+     "mode": "شفهي"
     }
    ],
    "handwriting": "I eat healthy food."
   },
   "37": {
+   "competence": "يتكلّم عن مكانه ونشاطه",
+   "vocabulary": [
+    "gym",
+    "park",
+    "workouts",
+    "running",
+    "sister"
+   ],
+   "rule": "I am at the … / We are running.",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and choose the right answer",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Put the verbs in the right place: having, flying, jumping",
-     "concepts": [
-      "E3"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Reorder the words to get a correct sentence",
-     "concepts": [
-      "E6"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Tick the words that have the same sound as \"good\"",
-     "concepts": []
+     "concepts": [
+      "E2"
+     ],
+     "mode": "شفهي"
     }
    ],
    "handwriting": "Lina is swinging."
   },
   "38": {
+   "competence": "يتكلّم عن الرياضة",
+   "vocabulary": [
+    "football",
+    "playground",
+    "friends",
+    "active",
+    "Saturdays"
+   ],
+   "rule": "They play … / on Saturdays",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and circle the right answer",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Match the pairs",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Complete the dialogue",
-     "concepts": [
-      "E3",
-      "E7"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Tick the right box",
-     "concepts": [
-      "E8"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "We like swimming."
   },
   "39": {
+   "competence": "يصف مزرعة وحيواناتها",
+   "vocabulary": [
+    "horses",
+    "turkeys",
+    "rabbits",
+    "hens",
+    "grass"
+   ],
+   "rule": "This is a … / These are …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and write True or False",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and complete the table",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Put in: This, These",
      "concepts": [
-      "E5"
-     ]
+      "E3"
+     ],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Reorder this sentence",
      "concepts": [
-      "E6",
       "E4"
-     ]
+     ],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "This cow is eating grass."
   },
   "40": {
+   "competence": "يسمّي صغار الحيوانات",
+   "vocabulary": [
+    "ducks",
+    "hens",
+    "sheep",
+    "foal",
+    "chick",
+    "lamb",
+    "calf"
+   ],
+   "rule": "We are on the farm.",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and find the right words",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and write True or False",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Match the pairs",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "This is a barn."
   },
   "41": {
+   "competence": "يصف تحضير الحساء",
+   "vocabulary": [
+    "soup",
+    "onions",
+    "tomatoes",
+    "lamb meat",
+    "oranges",
+    "juice"
+   ],
+   "rule": "I have two … and one …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and find the right words",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and write True or False",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Match the pairs",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "This is my favourite dish."
   },
   "42": {
+   "competence": "يعبّر عن المرض ويقدّم نصيحة",
+   "vocabulary": [
+    "headache",
+    "runny nose",
+    "sore throat",
+    "soup",
+    "water"
+   ],
+   "rule": "What's wrong with you? I have a …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and find the missing words",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and circle the right answer",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Colour the right answer",
-     "concepts": [
-      "E7"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Tick the words that have the same sound as \"sick\"",
-     "concepts": []
+     "concepts": [
+      "E2"
+     ],
+     "mode": "شفهي"
     }
    ],
    "handwriting": "I feel very well."
   },
   "43": {
+   "competence": "يصف حالة مريض والعلاج",
+   "vocabulary": [
+    "fever",
+    "runny nose",
+    "sore throat",
+    "cough syrup",
+    "clinic"
+   ],
+   "rule": "She has … / I have a headache.",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and write True or False",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and complete the table",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Reorder the following sentence",
-     "concepts": [
-      "E6",
-      "E4"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Tick the words that have the same sound as \"sneeze\"",
-     "concepts": []
+     "concepts": [
+      "E2"
+     ],
+     "mode": "شفهي"
     }
    ],
    "handwriting": "This is a wheelchair."
   },
   "44": {
+   "competence": "يصف حيوانًا بريًا",
+   "vocabulary": [
+    "elephants",
+    "big",
+    "grey",
+    "fruits",
+    "grass",
+    "wild"
+   ],
+   "rule": "That is a … / They eat …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and complete the table",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and write True or False",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Put a tick in the right box",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Reorder the following sentence",
      "concepts": [
-      "E6",
-      "E5"
-     ]
+      "E3"
+     ],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "Lina prefers gazelles."
   },
   "45": {
+   "competence": "يصنّف الحيوانات حسب غذائها",
+   "vocabulary": [
+    "puzzle",
+    "farm",
+    "wild",
+    "lions",
+    "foxes",
+    "monkeys"
+   ],
+   "rule": "on the right of / on the left of",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and write True or False",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and find the missing words",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Classify the animals in the right boxes",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Put the right answer: on the right, on the left",
-     "concepts": [
-      "E8"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "Cows are herbivores."
   },
   "46": {
+   "competence": "يميّز آكلات اللحوم والعشب",
+   "vocabulary": [
+    "lions",
+    "tigers",
+    "zebras",
+    "giraffes",
+    "meat",
+    "grass"
+   ],
+   "rule": "This / That / These / Those",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and circle the right answer",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and find the missing letters",
-     "concepts": [
-      "E9"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Put: This, That, These, Those",
      "concepts": [
-      "E5"
-     ]
+      "E3"
+     ],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Circle the words with the same sound as \"bird\"",
-     "concepts": []
+     "concepts": [
+      "E2"
+     ],
+     "mode": "شفهي"
     }
    ],
    "handwriting": "The kids are at the zoo."
   },
   "47": {
+   "competence": "يصف الريف",
+   "vocabulary": [
+    "countryside",
+    "cattle",
+    "sheep",
+    "chicken",
+    "barn"
+   ],
+   "rule": "Does he like …? Yes, he does.",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and circle the right answer",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and find the right words",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Match the pairs",
-     "concepts": [
-      "E7"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Circle the words with the same sound as \"short\"",
-     "concepts": []
+     "concepts": [
+      "E2"
+     ],
+     "mode": "شفهي"
     }
    ],
    "handwriting": "These are chicks around the hen."
   },
   "48": {
+   "competence": "يحكي في الهاتف عن مكانه",
+   "vocabulary": [
+    "zoo",
+    "giraffes",
+    "lions",
+    "monkeys",
+    "gorillas",
+    "horses"
+   ],
+   "rule": "Where are you? I am in the …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and complete the table",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Read the text and write True or False",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Read the text and find the missing words",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 4,
      "title": "Tick the words that have the same sound as \"horse\"",
-     "concepts": []
+     "concepts": [
+      "E2"
+     ],
+     "mode": "شفهي"
     }
    ],
    "handwriting": "I prefer tigers."
   },
   "49": {
+   "competence": "يصف عائلة البقر",
+   "vocabulary": [
+    "cow",
+    "bull",
+    "calf",
+    "cattle",
+    "herbivores",
+    "grass"
+   ],
+   "rule": "The male is called a …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and find the missing words",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Unscramble the following words",
-     "concepts": [
-      "E9"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Reorder the following sentence",
      "concepts": [
-      "E6",
-      "E5"
-     ]
+      "E3"
+     ],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "Rabbits are cute animals."
   },
   "50": {
+   "competence": "يصف الأسد",
+   "vocabulary": [
+    "jungle",
+    "zoo",
+    "meat",
+    "fur",
+    "tail",
+    "carnivores"
+   ],
+   "rule": "They live in … / They have …",
    "tasks": [
     {
      "n": 1,
      "title": "Read the text and tick True or False",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 2,
      "title": "Match the pairs",
-     "concepts": []
+     "concepts": [],
+     "mode": "كتابي"
     },
     {
      "n": 3,
      "title": "Reorder the following sentence",
-     "concepts": [
-      "E6"
-     ]
+     "concepts": [],
+     "mode": "كتابي"
     }
    ],
    "handwriting": "The wolf is on the right of the tree."
