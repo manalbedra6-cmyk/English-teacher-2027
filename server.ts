@@ -29,7 +29,7 @@ const audioAi = process.env.GEMINI_API_KEY
     })
   : null;
 
-let heliumCooldownUntil = 0;
+let heliumCooldownUntil = 0; const slowLimit = (ms: number) => new Promise<never>((_, no) => setTimeout(() => no(new Error('Gemini too slow')), ms));
 
 function isRateLimitError(err: unknown): boolean {
   if (!err || typeof err !== 'object') return false;
@@ -620,16 +620,16 @@ app.post('/api/tutor', async (req, res) => {
     let result: Awaited<ReturnType<typeof runAgent>> = { reply: '', events: [] };
     if (Date.now() >= heliumCooldownUntil) {
       try {
-        result = await runAgent(ai, 'gemini-helium', 'low', systemInstruction, history, agentReq);
+        result = await Promise.race([runAgent(ai, 'gemini-helium', 'low', systemInstruction, history, agentReq), slowLimit(12_000)]);
       } catch (heliumErr) {
-        if (!isRateLimitError(heliumErr)) throw heliumErr;
+        if ([400, 401, 403].includes((heliumErr as { status?: number }).status ?? 0)) throw heliumErr;
         heliumCooldownUntil = Date.now() + 15 * 60 * 1000;
         console.warn('gemini-helium rate limited in /api/tutor; switching to gemini-3.5-flash-lite.');
       }
     }
     if (!result.reply) {
       // نبدأ من جديد بالنموذج البديل حتى لا تُسجَّل نتيجة الأداة مرتين.
-      result = await runAgent(ai, 'gemini-3.5-flash-lite', 'minimal', systemInstruction, history, agentReq);
+      result = await Promise.race([runAgent(ai, 'gemini-3.5-flash-lite', 'minimal', systemInstruction, history, agentReq), slowLimit(40_000)]);
     }
     const replyText = hideTarget(result.reply, agentReq);
 
